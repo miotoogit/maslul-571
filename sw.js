@@ -1,7 +1,7 @@
 // Static offline cache. No analytics, no app data and no third-party requests.
 const BASE=new URL('./',self.location.href);
 const PREFIX='maslul571-pwa:'+BASE.pathname+':';
-const CACHE=PREFIX+'v7-web-20261226-2';
+const CACHE=PREFIX+'v7-web-20261226-3-install';
 const APP=new URL('index.html',BASE).href;
 const FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'].map(p=>new URL(p,BASE).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
